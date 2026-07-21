@@ -1,5 +1,5 @@
 ## About
-- DevOps and Infrastructure Developer
+- DevOps and Platform Engineer
 - Deep interest in software development/architecture, cloud computing, networking and automation
 
 ## Skillset
