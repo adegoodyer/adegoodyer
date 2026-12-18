@@ -1,5 +1,5 @@
 ## About
-- DevOps and Platform Engineer
+- Platform Engineer and Software Developer
 - Deep interest in software development/architecture, cloud computing, networking and automation
 
 ## Skillset
